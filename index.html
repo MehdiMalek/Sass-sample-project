@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="دوره‌های آموزشی تخصصی در زمینه طراحی و برنامه‌نویسی" />
+    <meta name="theme-color" content="#3672e4" />
+    <title>پروژه Sass | دوره‌های آموزشی</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="./Style/style.css" />
+  </head>
+  <body>
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-gear" viewBox="0 0 100 100">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M85 41.6 97.6 43.6v12.8L85 58.4l-4.3 10.4 7.5 10.3-9.1 9.1-10.3-7.5L58.4 85l-2 12.6H43.6L41.6 85l-10.4-4.3-10.3 7.5-9.1-9.1 7.5-10.3L15 58.4 2.4 56.4V43.6L15 41.6l4.3-10.4-7.5-10.3 9.1-9.1 10.3 7.5L41.6 15l2-12.6h12.8L58.4 15l10.4 4.3 10.3-7.5 9.1 9.1-7.5 10.3zM64 50a14 14 0 1 0-28 0 14 14 0 1 0 28 0z" />
+      </symbol>
+      <symbol id="i-telegram" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M22 2 11 13" />
+          <path d="M22 2 15 22l-4-9-9-4 20-7z" />
+        </g>
+      </symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <path d="M17.5 6.5h.01" />
+        </g>
+      </symbol>
+      <symbol id="i-twitter" viewBox="0 0 24 24">
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+      </symbol>
+      <symbol id="i-rss" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M4 11a9 9 0 0 1 9 9" />
+          <path d="M4 4a16 16 0 0 1 16 16" />
+          <circle cx="5" cy="19" r="1" />
+        </g>
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 7v5l3 2" />
+        </g>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M19 12H5" />
+          <path d="m12 19-7-7 7-7" />
+        </g>
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#course">پرش به محتوا</a>
+
+    <!-- start menu -->
+    <header class="site-header" id="nav">
+      <div class="container navbar">
+        <nav aria-label="منوی اصلی">
+          <ul class="nav-links">
+            <li><a href="#home">خانه</a></li>
+            <li><a href="#course">دوره‌های آموزشی</a></li>
+            <li><a href="#contact">تماس با ما</a></li>
+            <li><a href="#about">درباره ما</a></li>
+          </ul>
+        </nav>
+        <div class="social-icons">
+          <a
+            href="https://t.me/"
+            aria-label="تلگرام"
+            target="_blank"
+            rel="noopener noreferrer">
+            <svg class="icon"><use href="#i-telegram" /></svg>
+          </a>
+          <a
+            href="https://www.instagram.com/"
+            aria-label="اینستاگرام"
+            target="_blank"
+            rel="noopener noreferrer">
+            <svg class="icon"><use href="#i-instagram" /></svg>
+          </a>
+          <a
+            href="https://twitter.com/"
+            aria-label="توییتر"
+            target="_blank"
+            rel="noopener noreferrer">
+            <svg class="icon"><use href="#i-twitter" /></svg>
+          </a>
+          <a href="#contact" aria-label="خبرخوان">
+            <svg class="icon"><use href="#i-rss" /></svg>
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- end menu -->
+
+    <main>
+      <!-- start hero -->
+      <section class="hero container" id="home">
+        <div class="hero-text">
+          <h1>دوره‌های آموزشی تخصصی</h1>
+          <p>در زمینه مباحث مبتنی بر طراحی و برنامه‌نویسی</p>
+          <a class="btn" href="#course">
+            مشاهده دوره‌ها
+            <svg class="icon"><use href="#i-arrow" /></svg>
+          </a>
+        </div>
+
+        <div class="hero-art">
+          <svg class="deco gear-1" aria-hidden="true">
+            <use href="#i-gear" />
+          </svg>
+          <svg class="deco gear-2" aria-hidden="true">
+            <use href="#i-gear" />
+          </svg>
+          <img
+            class="hero-img"
+            src="./IMG/hero-forest-960.webp"
+            srcset="
+              ./IMG/hero-forest-640.webp   640w,
+              ./IMG/hero-forest-960.webp   960w,
+              ./IMG/hero-forest-1280.webp 1280w
+            "
+            sizes="(min-width: 1024px) 640px, 92vw"
+            width="960"
+            height="540"
+            fetchpriority="high"
+            decoding="async"
+            alt="تصویر گرافیکی جنگل کاج با آسمان پرستاره" />
+          <span class="deco sq-1" aria-hidden="true"></span>
+          <span class="deco sq-2" aria-hidden="true"></span>
+          <span class="deco sq-3" aria-hidden="true"></span>
+        </div>
+      </section>
+      <!-- end hero -->
+
+      <!-- start course -->
+      <section class="courses" id="course" aria-labelledby="course-title">
+        <div class="pipe" aria-hidden="true"></div>
+        <div class="container">
+          <h2 class="section-title" id="course-title">
+            دوره‌های در حال برگزاری
+          </h2>
+
+          <div class="course-grid">
+            <article class="course">
+              <span class="status">در حال برگزاری</span>
+              <img
+                class="thumb"
+                src="./IMG/course-mountain-480.webp"
+                srcset="
+                  ./IMG/course-mountain-480.webp 480w,
+                  ./IMG/course-mountain-960.webp 960w
+                "
+                sizes="(min-width: 1024px) 360px, (min-width: 640px) 45vw, 92vw"
+                width="480"
+                height="300"
+                loading="lazy"
+                decoding="async"
+                alt="منظره کوهستان برفی و دریاچه در غروب" />
+              <div class="course-body">
+                <div class="teacher">
+                  <img
+                    class="avatar"
+                    src="./IMG/teacher-mehdi.webp"
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    alt="" />
+                  <span class="teacher-name">مدرس مهدی</span>
+                </div>
+                <h3 class="course-title">
+                  <a href="#course">دوره طراحی وب</a>
+                </h3>
+                <div class="meta">
+                  <span class="time"
+                    ><svg class="icon"><use href="#i-clock" /></svg>۱۴:۰۰</span
+                  >
+                  <span class="price">غیر رایگان</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="course">
+              <span class="status">در حال برگزاری</span>
+              <img
+                class="thumb"
+                src="./IMG/course-sunset-480.webp"
+                srcset="
+                  ./IMG/course-sunset-480.webp 480w,
+                  ./IMG/course-sunset-960.webp 960w
+                "
+                sizes="(min-width: 1024px) 360px, (min-width: 640px) 45vw, 92vw"
+                width="480"
+                height="300"
+                loading="lazy"
+                decoding="async"
+                alt="گوزن در برابر غروب خورشید روی دریاچه" />
+              <div class="course-body">
+                <div class="teacher">
+                  <img
+                    class="avatar"
+                    src="./IMG/teacher-mehdi.webp"
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    alt="" />
+                  <span class="teacher-name">مدرس مهدی</span>
+                </div>
+                <h3 class="course-title">
+                  <a href="#course">دوره طراحی وب</a>
+                </h3>
+                <div class="meta">
+                  <span class="time"
+                    ><svg class="icon"><use href="#i-clock" /></svg>۱۴:۰۰</span
+                  >
+                  <span class="price">غیر رایگان</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="course">
+              <span class="status">در حال برگزاری</span>
+              <img
+                class="thumb"
+                src="./IMG/course-night-480.webp"
+                srcset="
+                  ./IMG/course-night-480.webp 480w,
+                  ./IMG/course-night-960.webp 960w
+                "
+                sizes="(min-width: 1024px) 360px, (min-width: 640px) 45vw, 92vw"
+                width="480"
+                height="300"
+                loading="lazy"
+                decoding="async"
+                alt="تپه و درخت‌ها زیر ماه در شب" />
+              <div class="course-body">
+                <div class="teacher">
+                  <img
+                    class="avatar"
+                    src="./IMG/teacher-mehdi.webp"
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    alt="" />
+                  <span class="teacher-name">مدرس مهدی</span>
+                </div>
+                <h3 class="course-title">
+                  <a href="#course">دوره طراحی وب</a>
+                </h3>
+                <div class="meta">
+                  <span class="time"
+                    ><svg class="icon"><use href="#i-clock" /></svg>۱۴:۰۰</span
+                  >
+                  <span class="price">غیر رایگان</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- end course -->
+    </main>
+
+    <!-- start footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <section id="about">
+          <h2>درباره ما</h2>
+          <p>
+            دوره‌های آموزشی تخصصی در زمینه طراحی و برنامه‌نویسی، به‌صورت
+            پروژه‌محور و کاربردی.
+          </p>
+        </section>
+        <section id="contact">
+          <h2>تماس با ما</h2>
+          <div class="social-icons">
+            <a
+              href="https://t.me/"
+              aria-label="تلگرام"
+              target="_blank"
+              rel="noopener noreferrer">
+              <svg class="icon"><use href="#i-telegram" /></svg>
+            </a>
+            <a
+              href="https://www.instagram.com/"
+              aria-label="اینستاگرام"
+              target="_blank"
+              rel="noopener noreferrer">
+              <svg class="icon"><use href="#i-instagram" /></svg>
+            </a>
+            <a
+              href="https://twitter.com/"
+              aria-label="توییتر"
+              target="_blank"
+              rel="noopener noreferrer">
+              <svg class="icon"><use href="#i-twitter" /></svg>
+            </a>
+          </div>
+        </section>
+      </div>
+      <p class="copyright">تمامی حقوق محفوظ است.</p>
+    </footer>
+  </body>
+</html>
